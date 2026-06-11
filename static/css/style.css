@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  width: 320px;
+}
+
+h1 {
+  text-align: center;
+  color: #333333;
+  margin-bottom: 24px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #555555;
+  font-size: 14px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+.requisitos {
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.requisitos p {
+  margin: 4px 0;
+  color: #888888;
+}
+
+.requisitos p.ok {
+  color: #27ae60;
+}
+
+.requisitos p.erro {
+  color: #e74c3c;
+}
+
+
+.mensagem {
+  margin-top: 16px;
+  padding: 10px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 14px;
+  display: none;
+}
+
+.mensagem.sucesso {
+  display: block;
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.mensagem.erro {
+  display: block;
+  background-color: #f8d7da;
+  color: #721c24;
+}
